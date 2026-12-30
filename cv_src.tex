@@ -1,0 +1,198 @@
+% LaTeX Curriculum Vitae Template
+%
+% Copyright (C) 2004-2009 Jason Blevins <jrblevin@sdf.lonestar.org>
+% http://jblevins.org/projects/cv-template/
+%
+% You may use use this document as a template to create your own CV
+% and you may redistribute the source code freely. No attribution is
+% required in any resulting documents. I do ask that you please leave
+% this notice and the above URL in the source code if you choose to
+% redistribute this file.
+
+\documentclass[a4paper]{article}
+
+\usepackage[english,polish]{babel}
+\usepackage{lmodern}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+
+\usepackage{hyperref}
+\usepackage{geometry}
+
+%% Comment the following lines to use the default Computer Modern font
+%% instead of the Palatino font provided by the mathpazo package.
+%% Remove the 'osf' bit if you don't like the old style figures.
+
+%\usepackage[sc,osf]{mathpazo}
+
+
+% Section wrapper definition
+\newenvironment{cvsection}[1]{\section*{#1}}{}
+\newenvironment{github}{}{}
+
+% Translatable
+\newcommand{\lastupdated}{}
+\newcommand{\cvabouttitle}{}
+\newcommand{\cveducationtitle}{}
+\newcommand{\cvemploymenttitle}{}
+\newcommand{\cvskillstitle}{}
+\newcommand{\cvshobbiestitle}{}
+
+\newcommand{\cvphonetitle}{}
+
+% Global
+\newcommand{\cvname}{Matvii Milyutin}
+\newcommand{\cvemail}{mateusz.miliutin@gmail.com}
+\newcommand{\cvphone}{+48 881 004 498}
+\newcommand{\cvclause}{Przykładowa klauzula RODO}
+\newcommand{\githublink}{github.com/Chackapon}
+
+% English texts
+\addto\captionsenglish{%
+    \renewcommand{\lastupdated}{Last updated}%
+    \renewcommand{\cvabouttitle}{About me}%
+    \renewcommand{\cveducationtitle}{Education}%
+    \renewcommand{\cvemploymenttitle}{Employment}%
+    \renewcommand{\cvskillstitle}{Skills}%
+    \renewcommand{\cvshobbiestitle}{Hobbies}
+    \renewcommand{\cvphonetitle}{Phone}%
+}
+
+% Polish texts
+\addto\captionspolish{%
+    \renewcommand{\lastupdated}{Ostatnia aktualizacja}
+    \renewcommand{\cvabouttitle}{O mnie}%
+    \renewcommand{\cveducationtitle}{Wykształcenie}%
+    \renewcommand{\cvemploymenttitle}{Doświadczenie zawodowe}%
+    \renewcommand{\cvskillstitle}{Umiejętności}%
+    \renewcommand{\cvshobbiestitle}{Zainteresowania}
+    \renewcommand{\cvphonetitle}{Telefon}%
+}
+
+% Choose lang
+% \selectlanguage{english}
+
+
+% The following metadata will show up in the PDF properties
+\hypersetup{
+  colorlinks = true,
+  urlcolor = black,
+  pdfauthor = {\cvname},
+  % pdfkeywords = {economics, statistics, mathematics},
+  pdftitle = {\cvname - CV},
+  pdfsubject = {CV},
+  pdfpagemode = UseNone
+}
+
+\geometry{
+  body={6.5in, 8.5in},
+  left=1.0in,
+  top=1.25in
+}
+
+% Customize page headers
+\pagestyle{myheadings}
+\markright{\cvname}
+\thispagestyle{empty}
+
+%% Custom section fonts
+%\usepackage{sectsty}
+%\sectionfont{\rmfamily\mdseries\Large}
+%\subsectionfont{\rmfamily\mdseries\itshape\large}
+
+% Other possible font commands include:
+% \ttfamily for teletype,
+% \sffamily for sans serif,
+% \bfseries for bold,
+% \scshape for small caps,
+% \normalsize, \large, \Large, \LARGE sizes.
+
+% Don't indent paragraphs.
+\setlength\parindent{0em}
+
+% Make lists without bullets
+% \renewenvironment{itemize}{
+%   \begin{list}{}{
+%     \setlength{\leftmargin}{1.5em}
+%   }
+% }{
+%   \end{list}
+% }
+
+\begin{document}
+
+% Place name at left
+{\huge \cvname}
+
+% Alternatively, print name centered and bold:
+%\centerline{\huge \bf \name}
+
+\vspace{0.3cm}
+
+\begin{minipage}{0.45\linewidth}
+    \cvphonetitle:  \cvphone \\
+    Email: \href{mailto:\cvemail}{\cvemail} \\
+    \begin{github}
+        Github: \href{https://www.\githublink/}{\githublink} \\
+    \end{github}
+\end{minipage}
+
+
+
+% ============ ABOUT ME ============
+\begin{cvsection}{\cvabouttitle}
+    \begin{samepage}
+        Lorem ipsum
+    \end{samepage}
+\end{cvsection}
+
+
+% ============ EDUCATION ============
+\begin{cvsection}{\cveducationtitle}
+
+\begin{itemize}
+  \item Informatyka Stosowana na Uniwersytecie Jagiellońskim, I stopień, 2023 - teraz
+\end{itemize}
+
+\end{cvsection}
+
+
+% ============ EMPLOYMENT ============
+\begin{cvsection}{\cvemploymenttitle}
+
+\renewcommand{\labelitemii}{>}
+
+\begin{itemize}
+\end{itemize}
+
+\end{cvsection}
+
+
+
+% ============ SKILLS ============
+\begin{cvsection}{\cvskillstitle}
+
+\begin{itemize}
+    \item Potrafię obsługiwać pakiet Microsoft Office i szybko opanowuję nowe oprogramowania.
+    \item Biegle mówię w języku polskim, angielskim (C1), ukraińskim i rosyjskim.
+    \item Organizacja czasu, prowadzenie projektów długoterminowych - w wolnym czasie zajmuję się muzyką i gram koncerty, co dało mi cenne doświadczenie planowania kosztów, czasu oraz grup ludzi.
+\end{itemize}
+
+\end{cvsection}
+
+% ============ HOBBIES ============
+% \begin{cvsection}{\cvshobbiestitle}
+
+% \end{cvsection}
+
+% ============ FOOTER ============
+\bigskip
+\begin{center}
+  \begin{footnotesize}
+    \lastupdated: \today \\
+    \cvclause
+    % \href{\footerlink}{\texttt{\footerlink}}
+  \end{footnotesize}
+\end{center}
+
+\end{document}

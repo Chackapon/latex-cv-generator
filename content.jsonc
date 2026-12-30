@@ -1,0 +1,56 @@
+{
+  "about": {
+    "it": {
+      "pl": "Jestem studentem informatyki stosowanej pierwszego stopnia. Moimi największymi zainteresowaniami jeszcze od dziecka były programowanie, inżynieria oprogramowania oraz praca z dźwiękiem. Na studiach polubiłem również tworzenie sprzętów wbudowanych.  W wolnym czasie tworzę muzykę i gram koncerty, co w parze z moimi zdolnościami informatycznymi dało mi szeroki zakres doświadczeń związanych z: analizą i przetwarzaniem sygnałów analogowych, projektowaniem urządzeń i systemów dźwiękowych na potrzeby koncertowe, modelowanie systemów informatycznych, a także organizowaniem imprez masowych i projektów grupowych. Moim obecnym celem jest wykorzystanie nabytej wiedzy w profesjonalnym środowisku i dalsze rozwijanie moich umiejętności.\n"
+    },
+    "general": {
+      "pl": "Jestem studentem informatyki stosowanej I stopnia, aktualnie na III roku studiów. Urodziłem się w Kijowie i w wieku 11 lat przeprowadziłem się do Krakowa. Dzięki temu biegle porozumiewam się w języku polski,, ukraińskim, rosyjskim, a także angielskim na poziomie C1. Szybko się uczę i adaptuję, lubię sumiennie wykonywać swoje zadania. Jestem osobą komunikatywną, umiem pracować w zespołach."
+    }
+//    "pl": "Jestem studentem informatyki stosowanej I stopnia, interesuje się programowaniem od samego dzieciństwa i pragnę pozyskać doświadczenie w zawodzie. Najbardziej ciągnie mnie do języków niskopoziomowych oraz programowania gier wideo, ale bez problemu będę umiał sie adaptowac do innych typów zadań. Jestem komunikatywna osoba, która lubi sie uczyć i pracować w zespołach i nie boi się wyzwań\n"
+
+  },
+
+  "education": {
+    "secondary": {
+
+    },
+    "higher": [
+      {
+        "pl": "Informatyka Stosowana na Uniwersytecie Jagiellońskim, I stopień, 2023 - teraz"
+      }
+    ]
+  },
+
+  "employment": [
+
+    {
+      "type": [ "self-empoyed", "teaching", "it", "children" ],
+      "title": {
+        "pl": "Korepetytor matematyki i informatyki"
+      },
+      "description": {
+        "pl": "Udzielałem korepetycji dla dzieci w szkole podstawowej, uczyłem matematyki i informatyki. Pomogło mi to wyćwiczyć cierpliwość i regularność, a także umiejętność precyzyjnego tłumaczenia."
+      }
+    },
+
+    {
+      "type": [ "manual", "security", "mass-event" ],
+      "title": {
+        "pl": "Członek służby informacyjnej w M\\&T Group [06.2023 - 08.2023]"
+      },
+      "description": {
+        "pl": "Jako członek służby informacyjnej odpowiadałem za sprawdzanie plecaków na wejściach do wydarzeń masowych i kontroli tłumu. Dało mi to cenne doświadczenie radzenia sobie z bardzo odpowiedzialnymi zadaniami, w których od wyniku mojej pracy mogło zależeć bezpieczeństwo innych ludzi."
+      }
+    },
+
+    {
+      "type": [ "manual", "service", "group-work" ],
+      "title": {
+        "pl": "Obsługa hotelowa w Agencji Go4Work [08.2024 - teraz]"
+      },
+      "description": {
+        "pl": "W pracy musiałem wykazywać się wielką elastycznością, gdyż pełniłem szeroki zakres obowiązków, od bezpośredniej obsługi klientów jako kelner po dbanie o odpowiednie ustawienie i wyposażenie sali na następny dzień. Nauczyłem się pracować zespołowo z ciągle wymieniającą się kadrą pracowniczą, a także byciu zawsze gotowym na wykonywanie zupełnie nowych zadań."
+      }
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+[project]
+name = "cv-it"
+version = "0.1.0"
+requires-python = ">=3.14"
+dependencies = [
+    "deep-translator>=1.11.4",
+    "jsonc-parser>=1.1.5",
+    "texsoup>=0.3.3",
+    "translators>=6.0.4",
+]
